@@ -1,15 +1,10 @@
 {
- "updated_at": "2026-12-30T10:50:51.423319+00:00",
+ "updated_at": "2026-12-31T11:05:48.297278+00:00",
  "views_total": 1,
  "views_uniques": 1,
  "cumulative_visitors": 2,
- "last_counted_date": "2026-12-30",
+ "last_counted_date": "2026-12-31",
  "daily": [
-  {
-   "date": "2026-12-16",
-   "views": 0,
-   "uniques": 0
-  },
   {
    "date": "2026-12-17",
    "views": 0,
@@ -72,6 +67,11 @@
   },
   {
    "date": "2026-12-29",
+   "views": 0,
+   "uniques": 0
+  },
+  {
+   "date": "2026-12-30",
    "views": 0,
    "uniques": 0
   }
